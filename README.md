@@ -1,6 +1,6 @@
 <picture><source media="(max-width: 700px)" srcset="images/build-small.svg"><img src="images/build.svg" alt="I build the app, and everything behind it. Apps: Flutter, Vue, React, React Native, TypeScript, SwiftUI. Backend: FastAPI, Go, Celery, LangChain, gRPC, GraphQL, WebSockets. Data: PostgreSQL, MongoDB, Redis, SQLite, Elasticsearch, Firebase, RabbitMQ, MQTT, NATS. Servers: Docker, GitHub Actions, Kubernetes, AWS, Terraform, Grafana. Hardware, when needed: C++, CAN bus, Raspberry Pi, STM32." width="100%"></picture>
 
-I’m a full-stack developer at GAIA. After hours I build my own apps, from the first screen to the server.
+I make products from start to finish. Most of them begin with something I needed myself. I work out what it should be, then I design it, build it and keep it running.
 
 <p>
   <a href="https://dorukarslan.com"><img src="images/link-website.svg" alt="Website"></a>
