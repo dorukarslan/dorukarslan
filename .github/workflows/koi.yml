@@ -1,0 +1,39 @@
+# Redraws the koi in the README every night and keeps only the latest one,
+# on its own "koi" branch, so main stays free of daily commits.
+name: Koi
+
+on:
+  schedule:
+    - cron: "20 0 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: [.github/workflows/koi.yml]
+
+permissions:
+  contents: write
+
+concurrency: koi
+
+jobs:
+  koi:
+    runs-on: ubuntu-latest
+    steps:
+      # v1.1.1
+      - uses: yalongwastaken/git-koi@82da0b7a5264df01db40e462073ab09d1b254575
+        with:
+          body: white
+          output-dir: koi
+      - name: Publish the koi
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir publish
+          cp koi/koi.gif publish/
+          cd publish
+          git init --quiet --initial-branch=koi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add koi.gif
+          git commit --quiet --message "Draw today's koi"
+          git push --quiet --force "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" koi

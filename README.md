@@ -1,18 +1,10 @@
-<picture><source media="(max-width: 700px)" srcset="images/build-small.svg"><img src="images/build.svg" alt="I build the app, and everything behind it: apps, backend, data, servers, and hardware when needed." width="100%"></picture>
+<picture><source media="(max-width: 767px)" srcset="images/empty.svg"><img align="right" src="https://raw.githubusercontent.com/dorukarslan/dorukarslan/koi/koi.gif" alt="A pixel-art koi drawn from my GitHub activity" title="Koi" width="200"></picture>
 
 ### Hi, I'm Doruk
 
 I'm a full-stack developer in Berlin. When I have some free time, I really enjoy building the things I need myself.
 
-<p>
-  <a href="https://dorukarslan.com"><img src="images/link-website.svg" alt="Website"></a>
-  <a href="https://www.linkedin.com/in/doruk-arslan-a084bb207/"><img src="images/link-linkedin.svg" alt="LinkedIn"></a>
-  <a href="https://www.behance.net/doruk_arslan"><img src="images/link-behance.svg" alt="Behance"></a>
-</p>
-
-### This is what I usually work with
-
-<picture><source media="(max-width: 700px)" srcset="images/stack-small.svg"><img src="images/stack.svg" alt="Flutter, Vue, React, TypeScript, Python, FastAPI, Go, LangChain, PostgreSQL, MongoDB, Redis, RabbitMQ, Docker, Kubernetes, AWS, Terraform, C++, Raspberry Pi" width="100%"></picture>
+[Website](https://dorukarslan.com) · [LinkedIn](https://www.linkedin.com/in/doruk-arslan/) · [Behance](https://www.behance.net/doruk_arslan)
 
 ### Here are some of my personal apps
 
@@ -37,4 +29,6 @@ I'm a full-stack developer in Berlin. When I have some free time, I really enjoy
 
 ### This is how often I'm here
 
-<picture><source media="(max-width: 700px)" srcset="https://streak-stats.demolab.com/?user=dorukarslan&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=24&amp;background=3352FF&amp;stroke=FFFFFF55&amp;ring=FFD13B&amp;fire=FFD13B&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=FFFFFF"><img src="https://streak-stats.demolab.com/?user=dorukarslan&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=24&amp;background=3352FF&amp;stroke=FFFFFF55&amp;ring=FFD13B&amp;fire=FFD13B&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=FFFFFF&amp;card_width=846" alt="My GitHub contributions, current streak and longest streak" width="100%"></picture>
+<p>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dorukarslan&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=24&amp;background=FFF6EA&amp;stroke=11111133&amp;ring=FF6A3D&amp;fire=FF6A3D&amp;currStreakNum=111111&amp;sideNums=111111&amp;currStreakLabel=111111&amp;sideLabels=111111&amp;dates=111111"><source media="(max-width: 700px)" srcset="https://streak-stats.demolab.com/?user=dorukarslan&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=24&amp;background=111111&amp;stroke=FFFFFF44&amp;ring=FF6A3D&amp;fire=FF6A3D&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=FFFFFF"><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=dorukarslan&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=24&amp;background=FFF6EA&amp;stroke=11111133&amp;ring=FF6A3D&amp;fire=FF6A3D&amp;currStreakNum=111111&amp;sideNums=111111&amp;currStreakLabel=111111&amp;sideLabels=111111&amp;dates=111111&amp;card_width=846"><img src="https://streak-stats.demolab.com/?user=dorukarslan&amp;hide_border=true&amp;disable_animations=true&amp;border_radius=24&amp;background=111111&amp;stroke=FFFFFF44&amp;ring=FF6A3D&amp;fire=FF6A3D&amp;currStreakNum=FFFFFF&amp;sideNums=FFFFFF&amp;currStreakLabel=FFFFFF&amp;sideLabels=FFFFFF&amp;dates=FFFFFF&amp;card_width=846" alt="My GitHub contributions, current streak and longest streak" width="100%"></picture>
+</p>
